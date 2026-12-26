@@ -1,0 +1,13 @@
+RAX AI: putting it on GitHub
+
+1. On github.com choose New repository, name it rax-ai, make it Public, press Create.
+2. Press "uploading an existing file", open this folder, select everything inside it,
+   drag it into the page and press "Commit changes".
+   Turn on View > Show > Hidden items in File Explorer first, so the .github folder
+   comes along. It lets GitHub build the installer for you.
+3. Do not upload RAX-AI-Setup.exe with the files: GitHub does not allow files that big there.
+   Open Releases > Create a new release, type the tag 1.0.0, attach the exe and press Publish.
+
+To change something: edit the files, then run  npm install  and  npm start  (needs Node.js 22).
+
+Never put your API key in these files. RAX keeps it on your laptop, encrypted.
